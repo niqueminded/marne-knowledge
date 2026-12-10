@@ -1,0 +1,216 @@
+{
+  "checked_on": "2026-12-10",
+  "references": [
+    {
+      "category": "Awards",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46390-AR_600-8-22-000-WEB-1.pdf",
+      "edition": "11 May 2026",
+      "effective": "11 Jun 2026",
+      "id": "ar-600-8-22-military-awards",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 600-8-22 · Military Awards",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Evaluations",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43117-AR_623-3-001-WEB-2.pdf",
+      "edition": "14 Feb 2025",
+      "effective": null,
+      "id": "ar-623-3-evaluation-reporting-system",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 623-3 · Evaluation Reporting System",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Evaluations",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43006-PAM_623-3-000-WEB-1.pdf",
+      "edition": "12 Feb 2025",
+      "effective": null,
+      "id": "da-pam-623-3-evaluation-reporting-system",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Procedures and guidance; verify governing policy.",
+      "title": "DA Pam 623-3 · Evaluation Reporting System",
+      "type": "Pamphlet"
+    },
+    {
+      "category": "Fort Stewart",
+      "document_url": "https://home.army.mil/stewart/1417/8067/1138/FSGA_Plain_Language_Brief_04JUN26_1.pdf",
+      "edition": "4 Jun 2026",
+      "effective": null,
+      "id": "fort-stewart-privatized-housing-plain-language-brief",
+      "issuer": "U.S. Army installation publisher",
+      "scope": "Guide or local example, not governing policy.",
+      "title": "Fort Stewart Privatized Housing Plain Language Brief",
+      "type": "Reference guide"
+    },
+    {
+      "category": "Fort Stewart",
+      "document_url": "https://home.army.mil/stewart/3317/5699/7678/2025_USAG_POLICY_6_Standards_of_Dress_and_Prohibited_Attire.pdf",
+      "edition": null,
+      "effective": null,
+      "id": "usag-policy-6-standards-of-dress",
+      "issuer": "U.S. Army installation publisher",
+      "scope": "Fort Stewart / Hunter Army Airfield; confirm local currency.",
+      "title": "USAG Policy 6 - Standards of Dress",
+      "type": "Local policy"
+    },
+    {
+      "category": "Pay and PCS",
+      "document_url": "https://home.army.mil/knox/7316/3457/7136/Understanding_Your_LES.pdf",
+      "edition": null,
+      "effective": null,
+      "id": "dfas-understanding-your-army-leave-and-earnings-statement",
+      "issuer": "U.S. Army installation publisher",
+      "scope": "Guide or local example, not governing policy.",
+      "title": "DFAS - Understanding Your Army Leave and Earnings Statement",
+      "type": "Reference guide"
+    },
+    {
+      "category": "Pay and PCS",
+      "document_url": "https://home.army.mil/campbell/5817/7524/5828/Separations-Retirements_Brief.pdf",
+      "edition": null,
+      "effective": null,
+      "id": "finance-separations-and-retirement-brief-fort-campbell",
+      "issuer": "U.S. Army installation publisher",
+      "scope": "Guide or local example, not governing policy.",
+      "title": "Finance Separations and Retirement Brief (Fort Campbell)",
+      "type": "Reference guide"
+    },
+    {
+      "category": "Pay and PCS",
+      "document_url": "https://home.army.mil/stewart/application/files/3416/7871/5817/PCS_Moving_Checklist.pdf",
+      "edition": null,
+      "effective": null,
+      "id": "fort-stewart-acs-pcs-moving-checklist",
+      "issuer": "U.S. Army installation publisher",
+      "scope": "Guide or local example, not governing policy.",
+      "title": "Fort Stewart ACS - PCS Moving Checklist",
+      "type": "Reference guide"
+    },
+    {
+      "category": "Pay and PCS",
+      "document_url": "https://home.army.mil/campbell/7117/7550/8563/PCS_Out_Processing_Brief_2026.pdf",
+      "edition": null,
+      "effective": null,
+      "id": "pcs-entitlements-and-out-processing-brief-fort-campbell",
+      "issuer": "U.S. Army installation publisher",
+      "scope": "Guide or local example, not governing policy.",
+      "title": "PCS Entitlements and Out-Processing Brief (Fort Campbell)",
+      "type": "Reference guide"
+    },
+    {
+      "category": "Pay and PCS",
+      "document_url": "https://home.army.mil/campbell/5717/7550/8563/SmartVoucher_In_Processing_Brief2026.pdf",
+      "edition": null,
+      "effective": null,
+      "id": "pcs-in-processing-and-smartvoucher-instructions-fort-campbell",
+      "issuer": "U.S. Army installation publisher",
+      "scope": "Guide or local example, not governing policy.",
+      "title": "PCS In-Processing and SmartVoucher Instructions (Fort Campbell)",
+      "type": "Reference guide"
+    },
+    {
+      "category": "Personnel",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN30763-AR_600-37-000-WEB-1.pdf",
+      "edition": "2 Oct 2020",
+      "effective": null,
+      "id": "ar-600-37-unfavorable-information",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 600-37 · Unfavorable Information",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Personnel",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43237-AR_600-8-000-WEB-1.pdf",
+      "edition": "26 Sep 2025",
+      "effective": "26 Oct 2025",
+      "id": "ar-600-8-military-human-resources-management",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 600-8 · Military Human Resources Management",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Personnel",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN30769-AR_600-8-2-000-WEB-2.pdf",
+      "edition": "5 Apr 2021",
+      "effective": null,
+      "id": "ar-600-8-2-suspension-of-favorable-personnel-actions-flag",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 600-8-2 · Suspension of Favorable Personnel Actions (Flag)",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Personnel",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN35366-AR_601-280-000-WEB-1.pdf",
+      "edition": "14 Apr 2023",
+      "effective": "14 May 2023",
+      "id": "ar-601-280-army-retention-program",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 601-280 · Army Retention Program",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Personnel",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN44417-AR_614-200-001-WEB-2.pdf",
+      "edition": "27 Jun 2025",
+      "effective": "27 Jul 2025",
+      "id": "ar-614-200-enlisted-assignments-and-utilization-management",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 614-200 · Enlisted Assignments and Utilization Management",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Personnel",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN40515-AR_635-200-000-WEB-1.pdf",
+      "edition": "30 Jun 2025",
+      "effective": "30 Jul 2025",
+      "id": "ar-635-200-active-duty-enlisted-administrative-separations",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 635-200 · Active Duty Enlisted Administrative Separations",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Promotions",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43646-AR_600-8-19-000-WEB-1.pdf",
+      "edition": "6 Mar 2026",
+      "effective": "6 Apr 2026",
+      "id": "ar-600-8-19-enlisted-promotions-and-demotions",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 600-8-19 · Enlisted Promotions and Demotions",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Records",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN38446-AR_25-400-2-001-WEB-2.pdf",
+      "edition": "18 Oct 2022",
+      "effective": "18 Nov 2022",
+      "id": "ar-25-400-2-army-records-management-program",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 25-400-2 · Army Records Management Program",
+      "type": "Army regulation"
+    },
+    {
+      "category": "Records",
+      "document_url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN30770-AR_600-8-104-000-WEB-1.pdf",
+      "edition": "29 Jun 2023",
+      "effective": null,
+      "id": "ar-600-8-104-army-military-human-resource-records-management",
+      "issuer": "Army Publishing Directorate",
+      "scope": "Army-wide regulation; check scope and current changes.",
+      "title": "AR 600-8-104 · Army Military Human Resource Records Management",
+      "type": "Army regulation"
+    }
+  ],
+  "release": "MK-20261210-a65dc4da984b",
+  "schema": 1
+}
